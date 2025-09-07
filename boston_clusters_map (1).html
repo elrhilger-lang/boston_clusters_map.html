@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    
+        <script>
+            L_NO_TOUCH = false;
+            L_DISABLE_3D = false;
+        </script>
+    
+    <style>html, body {width: 100%;height: 100%;margin: 0;padding: 0;}</style>
+    <style>#map {position:absolute;top:0;bottom:0;right:0;left:0;}</style>
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.6.0/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css"/>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_23e5b57dbb1ccab6478eee1de69efeb0 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+            </style>
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_23e5b57dbb1ccab6478eee1de69efeb0" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_23e5b57dbb1ccab6478eee1de69efeb0 = L.map(
+                "map_23e5b57dbb1ccab6478eee1de69efeb0",
+                {
+                    center: [42.3601, -71.0589],
+                    crs: L.CRS.EPSG3857,
+                    zoom: 13,
+                    zoomControl: true,
+                    preferCanvas: false,
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a2168a909ff51e4f045260de534624ca = L.tileLayer(
+                "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {"attribution": "Data by \u0026copy; \u003ca href=\"http://openstreetmap.org\"\u003eOpenStreetMap\u003c/a\u003e, under \u003ca href=\"http://www.openstreetmap.org/copyright\"\u003eODbL\u003c/a\u003e.", "detectRetina": false, "maxNativeZoom": 18, "maxZoom": 18, "minZoom": 0, "noWrap": false, "opacity": 1, "subdomains": "abc", "tms": false}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var marker_e5f558593f29539bbe77b289108d361d = L.marker(
+                [42.3409, -71.0837],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_0d8252851e63d154fc7e020f0b52250e = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_e5f558593f29539bbe77b289108d361d.setIcon(icon_0d8252851e63d154fc7e020f0b52250e);
+        
+    
+        var popup_8122daa2c50bea23f8b26b6f6738aa73 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_d8dd4663fb012709c15cf49d1f6034c5 = $(`<div id="html_d8dd4663fb012709c15cf49d1f6034c5" style="width: 100.0%; height: 100.0%;">411 Massachusetts Ave (Day 1 – South End & Fenway)</div>`)[0];
+            popup_8122daa2c50bea23f8b26b6f6738aa73.setContent(html_d8dd4663fb012709c15cf49d1f6034c5);
+        
+
+        marker_e5f558593f29539bbe77b289108d361d.bindPopup(popup_8122daa2c50bea23f8b26b6f6738aa73)
+        ;
+
+        
+    
+    
+            marker_e5f558593f29539bbe77b289108d361d.bindTooltip(
+                `<div>
+                     411 Massachusetts Ave
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_d4a9c28d1a1b21ec46c4cdebeb9ad202 = L.marker(
+                [42.3429, -71.0651],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_3bec196077d0d5633dab7856d775cec7 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_d4a9c28d1a1b21ec46c4cdebeb9ad202.setIcon(icon_3bec196077d0d5633dab7856d775cec7);
+        
+    
+        var popup_13514e0fdf38a8281b21c51c28435103 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c01d14a04f7628caef045dcf202a9651 = $(`<div id="html_c01d14a04f7628caef045dcf202a9651" style="width: 100.0%; height: 100.0%;">SoWa Art + Design District (Day 1 – South End & Fenway)</div>`)[0];
+            popup_13514e0fdf38a8281b21c51c28435103.setContent(html_c01d14a04f7628caef045dcf202a9651);
+        
+
+        marker_d4a9c28d1a1b21ec46c4cdebeb9ad202.bindPopup(popup_13514e0fdf38a8281b21c51c28435103)
+        ;
+
+        
+    
+    
+            marker_d4a9c28d1a1b21ec46c4cdebeb9ad202.bindTooltip(
+                `<div>
+                     SoWa Art + Design District
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_b036158ab6645a03710f5dcaf0b0afab = L.marker(
+                [42.3345, -71.0498],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_9ae0f25277092c1a321f179f49469a0a = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_b036158ab6645a03710f5dcaf0b0afab.setIcon(icon_9ae0f25277092c1a321f179f49469a0a);
+        
+    
+        var popup_cee261f8210993478f5a696606fd040b = L.popup({"maxWidth": "100%"});
+
+        
+            var html_37892c1f30ab9d38584ce0e76deb45a8 = $(`<div id="html_37892c1f30ab9d38584ce0e76deb45a8" style="width: 100.0%; height: 100.0%;">The Dirty Italian (Day 1 – South End & Fenway)</div>`)[0];
+            popup_cee261f8210993478f5a696606fd040b.setContent(html_37892c1f30ab9d38584ce0e76deb45a8);
+        
+
+        marker_b036158ab6645a03710f5dcaf0b0afab.bindPopup(popup_cee261f8210993478f5a696606fd040b)
+        ;
+
+        
+    
+    
+            marker_b036158ab6645a03710f5dcaf0b0afab.bindTooltip(
+                `<div>
+                     The Dirty Italian
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_35ba9e9de14aad3155f64d24a2b4f6b3 = L.marker(
+                [42.3386, -71.0995],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_eb34eedb8cc78a5f2941bc2c9fd51555 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_35ba9e9de14aad3155f64d24a2b4f6b3.setIcon(icon_eb34eedb8cc78a5f2941bc2c9fd51555);
+        
+    
+        var popup_6827b4e21a7df7abda3cc5ca215148f7 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_8413313f729c73b9678bb25cc6b1c0d3 = $(`<div id="html_8413313f729c73b9678bb25cc6b1c0d3" style="width: 100.0%; height: 100.0%;">Isabella Stewart Gardner Museum (Day 1 – South End & Fenway)</div>`)[0];
+            popup_6827b4e21a7df7abda3cc5ca215148f7.setContent(html_8413313f729c73b9678bb25cc6b1c0d3);
+        
+
+        marker_35ba9e9de14aad3155f64d24a2b4f6b3.bindPopup(popup_6827b4e21a7df7abda3cc5ca215148f7)
+        ;
+
+        
+    
+    
+            marker_35ba9e9de14aad3155f64d24a2b4f6b3.bindTooltip(
+                `<div>
+                     Isabella Stewart Gardner Museum
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_edc709015d6ad154efd1ab2c11fbb2aa = L.marker(
+                [42.3467, -71.0972],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_28d2c543bb9a22e39647c4d806597aea = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "red", "prefix": "glyphicon"}
+            );
+            marker_edc709015d6ad154efd1ab2c11fbb2aa.setIcon(icon_28d2c543bb9a22e39647c4d806597aea);
+        
+    
+        var popup_7ba47b0f8ba26d8791d63dd924465089 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_31a20f4506b7afaf1f83bf0f5e1eb37a = $(`<div id="html_31a20f4506b7afaf1f83bf0f5e1eb37a" style="width: 100.0%; height: 100.0%;">Fenway Park (Day 1 – South End & Fenway)</div>`)[0];
+            popup_7ba47b0f8ba26d8791d63dd924465089.setContent(html_31a20f4506b7afaf1f83bf0f5e1eb37a);
+        
+
+        marker_edc709015d6ad154efd1ab2c11fbb2aa.bindPopup(popup_7ba47b0f8ba26d8791d63dd924465089)
+        ;
+
+        
+    
+    
+            marker_edc709015d6ad154efd1ab2c11fbb2aa.bindTooltip(
+                `<div>
+                     Fenway Park
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_6ece74a5a3f9633d3bb9bcae8e9e50a0 = L.marker(
+                [42.356, -71.0706],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_c6cb27c063ce9c7a513cca0ff6d3f3fc = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_6ece74a5a3f9633d3bb9bcae8e9e50a0.setIcon(icon_c6cb27c063ce9c7a513cca0ff6d3f3fc);
+        
+    
+        var popup_c28ea5fdf2f79e2cb42588385cacd1b2 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_ae4a456544be1156761138e7082a60ca = $(`<div id="html_ae4a456544be1156761138e7082a60ca" style="width: 100.0%; height: 100.0%;">Cheers (Beacon Hill) (Day 2 – Downtown & Waterfront)</div>`)[0];
+            popup_c28ea5fdf2f79e2cb42588385cacd1b2.setContent(html_ae4a456544be1156761138e7082a60ca);
+        
+
+        marker_6ece74a5a3f9633d3bb9bcae8e9e50a0.bindPopup(popup_c28ea5fdf2f79e2cb42588385cacd1b2)
+        ;
+
+        
+    
+    
+            marker_6ece74a5a3f9633d3bb9bcae8e9e50a0.bindTooltip(
+                `<div>
+                     Cheers (Beacon Hill)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_804814929f5ae475d076d295722d4d48 = L.marker(
+                [42.3566, -71.0612],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_a34c21fb14f259e95e768def97a20336 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_804814929f5ae475d076d295722d4d48.setIcon(icon_a34c21fb14f259e95e768def97a20336);
+        
+    
+        var popup_579d11d93e520e62456c24cc5c6d8557 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_dd67f98a55abb616bc087c1170643856 = $(`<div id="html_dd67f98a55abb616bc087c1170643856" style="width: 100.0%; height: 100.0%;">Sam LaGrassa’s (Day 2 – Downtown & Waterfront)</div>`)[0];
+            popup_579d11d93e520e62456c24cc5c6d8557.setContent(html_dd67f98a55abb616bc087c1170643856);
+        
+
+        marker_804814929f5ae475d076d295722d4d48.bindPopup(popup_579d11d93e520e62456c24cc5c6d8557)
+        ;
+
+        
+    
+    
+            marker_804814929f5ae475d076d295722d4d48.bindTooltip(
+                `<div>
+                     Sam LaGrassa’s
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_48e38122d316cb76696ea1616c11e14e = L.marker(
+                [42.36, -71.0568],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_f95120ee3294a9208366af76a37b0fc5 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_48e38122d316cb76696ea1616c11e14e.setIcon(icon_f95120ee3294a9208366af76a37b0fc5);
+        
+    
+        var popup_bf3b9d404c8997ad91ae73ee1360fa15 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_c75316cd5ccd2f3e2b14ae2070e9ecd7 = $(`<div id="html_c75316cd5ccd2f3e2b14ae2070e9ecd7" style="width: 100.0%; height: 100.0%;">Quincy Market (Day 2 – Downtown & Waterfront)</div>`)[0];
+            popup_bf3b9d404c8997ad91ae73ee1360fa15.setContent(html_c75316cd5ccd2f3e2b14ae2070e9ecd7);
+        
+
+        marker_48e38122d316cb76696ea1616c11e14e.bindPopup(popup_bf3b9d404c8997ad91ae73ee1360fa15)
+        ;
+
+        
+    
+    
+            marker_48e38122d316cb76696ea1616c11e14e.bindTooltip(
+                `<div>
+                     Quincy Market
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_a2914f4401d9dfe4640ab6ea75d6d278 = L.marker(
+                [42.3592, -71.0496],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_580c5650812c7880299052d3d7d39678 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "blue", "prefix": "glyphicon"}
+            );
+            marker_a2914f4401d9dfe4640ab6ea75d6d278.setIcon(icon_580c5650812c7880299052d3d7d39678);
+        
+    
+        var popup_11160b9d97748bec1ff4ac5e791f1a16 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_31413d46117c851c7ff3dd8fd03dc44b = $(`<div id="html_31413d46117c851c7ff3dd8fd03dc44b" style="width: 100.0%; height: 100.0%;">Boston Harbor Cruises (Long Wharf) (Day 2 – Downtown & Waterfront)</div>`)[0];
+            popup_11160b9d97748bec1ff4ac5e791f1a16.setContent(html_31413d46117c851c7ff3dd8fd03dc44b);
+        
+
+        marker_a2914f4401d9dfe4640ab6ea75d6d278.bindPopup(popup_11160b9d97748bec1ff4ac5e791f1a16)
+        ;
+
+        
+    
+    
+            marker_a2914f4401d9dfe4640ab6ea75d6d278.bindTooltip(
+                `<div>
+                     Boston Harbor Cruises (Long Wharf)
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_c884ac48f0e3010f2f6edb22a831a600 = L.marker(
+                [42.3647, -71.0544],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_a174739682f24d797898f5c0e86c4abf = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_c884ac48f0e3010f2f6edb22a831a600.setIcon(icon_a174739682f24d797898f5c0e86c4abf);
+        
+    
+        var popup_094e1e769a11f76c0f974826c6f1badf = L.popup({"maxWidth": "100%"});
+
+        
+            var html_6605a0c00dfb89b57e14715849118ebc = $(`<div id="html_6605a0c00dfb89b57e14715849118ebc" style="width: 100.0%; height: 100.0%;">Modern Pastry (Day 3 – North End)</div>`)[0];
+            popup_094e1e769a11f76c0f974826c6f1badf.setContent(html_6605a0c00dfb89b57e14715849118ebc);
+        
+
+        marker_c884ac48f0e3010f2f6edb22a831a600.bindPopup(popup_094e1e769a11f76c0f974826c6f1badf)
+        ;
+
+        
+    
+    
+            marker_c884ac48f0e3010f2f6edb22a831a600.bindTooltip(
+                `<div>
+                     Modern Pastry
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_5f107350ab9f85921201dee93a004e5d = L.marker(
+                [42.3651, -71.0545],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_6c37b5eb97d30ec34cb85c5b29553d5d = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_5f107350ab9f85921201dee93a004e5d.setIcon(icon_6c37b5eb97d30ec34cb85c5b29553d5d);
+        
+    
+        var popup_fb4ca56f54c7d1daea727d242a33de07 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_9e415b2699e5592d9435df2cfc2fbf44 = $(`<div id="html_9e415b2699e5592d9435df2cfc2fbf44" style="width: 100.0%; height: 100.0%;">Mike’s Pastry (Day 3 – North End)</div>`)[0];
+            popup_fb4ca56f54c7d1daea727d242a33de07.setContent(html_9e415b2699e5592d9435df2cfc2fbf44);
+        
+
+        marker_5f107350ab9f85921201dee93a004e5d.bindPopup(popup_fb4ca56f54c7d1daea727d242a33de07)
+        ;
+
+        
+    
+    
+            marker_5f107350ab9f85921201dee93a004e5d.bindTooltip(
+                `<div>
+                     Mike’s Pastry
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_3ca0333352aaf1d4afeb64e161d1f233 = L.marker(
+                [42.3648, -71.055],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_ef5b03b88f033265cbf6e0e52a711d36 = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_3ca0333352aaf1d4afeb64e161d1f233.setIcon(icon_ef5b03b88f033265cbf6e0e52a711d36);
+        
+    
+        var popup_fe2effe6e8c0abd318073b81f3ba11f9 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_32ef69f7e5644427b88ae523ae7d08b0 = $(`<div id="html_32ef69f7e5644427b88ae523ae7d08b0" style="width: 100.0%; height: 100.0%;">Galleria Umberto (Day 3 – North End)</div>`)[0];
+            popup_fe2effe6e8c0abd318073b81f3ba11f9.setContent(html_32ef69f7e5644427b88ae523ae7d08b0);
+        
+
+        marker_3ca0333352aaf1d4afeb64e161d1f233.bindPopup(popup_fe2effe6e8c0abd318073b81f3ba11f9)
+        ;
+
+        
+    
+    
+            marker_3ca0333352aaf1d4afeb64e161d1f233.bindTooltip(
+                `<div>
+                     Galleria Umberto
+                 </div>`,
+                {"sticky": true}
+            );
+        
+    
+            var marker_9e693a1aeb72d5780e804bb113be0f9c = L.marker(
+                [42.3661, -71.0575],
+                {}
+            ).addTo(map_23e5b57dbb1ccab6478eee1de69efeb0);
+        
+    
+            var icon_4426097b0f5ce1b502c0d830fccfb7be = L.AwesomeMarkers.icon(
+                {"extraClasses": "fa-rotate-0", "icon": "info-sign", "iconColor": "white", "markerColor": "green", "prefix": "glyphicon"}
+            );
+            marker_9e693a1aeb72d5780e804bb113be0f9c.setIcon(icon_4426097b0f5ce1b502c0d830fccfb7be);
+        
+    
+        var popup_1601a97be345dfb6ac65bfcfead9ea75 = L.popup({"maxWidth": "100%"});
+
+        
+            var html_f057f79fc722a4de2ddb0d737ab10850 = $(`<div id="html_f057f79fc722a4de2ddb0d737ab10850" style="width: 100.0%; height: 100.0%;">Tony & Elaine’s (Day 3 – North End)</div>`)[0];
+            popup_1601a97be345dfb6ac65bfcfead9ea75.setContent(html_f057f79fc722a4de2ddb0d737ab10850);
+        
+
+        marker_9e693a1aeb72d5780e804bb113be0f9c.bindPopup(popup_1601a97be345dfb6ac65bfcfead9ea75)
+        ;
+
+        
+    
+    
+            marker_9e693a1aeb72d5780e804bb113be0f9c.bindTooltip(
+                `<div>
+                     Tony & Elaine’s
+                 </div>`,
+                {"sticky": true}
+            );
+        
+</script>
+</html>
